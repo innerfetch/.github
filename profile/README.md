@@ -1,3 +1,5 @@
+![Innerfetch API](https://innerfetch.com/og.jpg)
+
 # Innerfetch
 
 **B2B data enrichment and company intelligence API** — built from the public web, with REST and MCP endpoints for sales teams and AI agents.
